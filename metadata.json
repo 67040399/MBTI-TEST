@@ -1,0 +1,6 @@
+{
+  "name": "MyPersonality – MBTI Personality Test",
+  "description": "แบบทดสอบบุคลิกภาพ MBTI ภาษาไทย 48 คำถาม พร้อมผลวิเคราะห์เชิงลึก บุคลิกภาพครบทั้ง 16 ประเภท ประวัติการทดสอบ และฟีเจอร์แชร์/ดาวน์โหลดผลลัพธ์ ทำงานบนเบราว์เซอร์ 100%",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
